@@ -1,6 +1,12 @@
 body {
     margin: 0;
     background-color: rgb(17, 60, 22);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+main {
+    flex: 1;
 }
 :root {
     --primary-color: crimson;
@@ -29,6 +35,8 @@ h1 {
     padding: 20px;
     margin: 20px;
     border-radius: 10px;
+    text-align: center;
+    
 }
 .pricing-cards:hover {
     box-shadow: 2px 3px 5px rgb(2, 37, 2);
@@ -43,4 +51,41 @@ h1 {
 .pricing-cards h4 {
     color: white;
     font-size: 20px;
+}
+.pricing-cards p {
+    color: #fff;
+    text-align: center;
+    font-weight: bold;
+}
+.pricing-cards ul li {
+    list-style-position: inside;
+    margin: 0 1.25rem;
+    padding-left: 0;
+    text-align: left;
+    display: inline-block;
+}
+.pricing-cards ul li {
+    list-style:circle;
+    font-family: Arial, Helvetica, sans-serif;
+    
+
+}
+footer {
+    padding: 1rem;
+    text-align: center;
+    color: white;
+    font-weight: bold;
+}
+button {
+    border: 2px solid rgb(247, 4, 4);
+    border-radius: 10px;
+    background-color: crimson;
+    color: white;
+    padding: 10px;
+}
+span {
+    border: 2px solid yellow;
+    background-color: yellow;
+    border-radius: 10px;
+    padding: 5px;
 }
