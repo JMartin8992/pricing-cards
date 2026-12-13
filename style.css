@@ -1,0 +1,46 @@
+body {
+    margin: 0;
+    background-color: rgb(17, 60, 22);
+}
+:root {
+    --primary-color: crimson;
+}
+h1 {
+    color: var(--primary-color);
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 50px;
+    text-align: center;
+
+}
+.pricing-container {
+    border: 2px solid rgb(15, 72, 16);
+    max-width: 900px;
+    margin:auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 10px;
+    padding: 70px;
+    box-shadow: 2px 3px 5px rgb(2, 37, 2);
+    border-radius: 10px;
+}
+.pricing-cards {
+    border: 2px solid  rgb(15, 72, 16);
+    transition: transform .3s ease;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+}
+.pricing-cards:hover {
+    box-shadow: 2px 3px 5px rgb(2, 37, 2);
+    transform:rotateX(10deg);
+}
+.pricing-cards h3 {
+    color: white;
+    text-align: center;
+    font-size: 30px;
+    text-decoration: underline;
+}
+.pricing-cards h4 {
+    color: white;
+    font-size: 20px;
+}
